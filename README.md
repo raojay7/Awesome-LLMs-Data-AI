@@ -607,6 +607,7 @@ The substrate view highlights a shift from **raw scale toward curated informatio
 - [AlpaGasus: Training a Better Alpaca Model with Fewer Data](https://arxiv.org/abs/2307.08701). ICLR 2024.
 - [IFD: Instruction-Following Difficulty Score for Data Selection](https://arxiv.org/html/2308.12032v4). NAACL 2024.
 - [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948). arXiv 2025.
+- [MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection](https://arxiv.org/abs/2605.30288). arXiv 2026.
 #### 4.3.3 Composite Strategy
 - [LIMA: Less Is More for Alignment](https://arxiv.org/abs/2305.11206). NeurIPS 2023.
 - [MoDS: Model-Oriented Data Selection for Instruction Tuning](https://arxiv.org/abs/2311.15653). arXiv 2023.
